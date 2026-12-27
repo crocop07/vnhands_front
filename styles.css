@@ -284,6 +284,25 @@ section {
   box-shadow: none !important;
 }
 
+.holiday-notice {
+  background-color: #f8f1e7;
+  border: 1px solid #e8d9c5;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 1100px;
+  text-align: center;
+  color: #514334;
+  line-height: 1.6;
+}
+
+.holiday-notice strong:first-child {
+  font-size: 1.2rem;
+}
+
+.holiday-notice p {
+  margin: 8px 0;
+}
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
@@ -475,6 +494,12 @@ section {
     /* Maintain aspect ratio */
 
 
+  }
+
+  .holiday-notice {
+    margin: 12px;
+    padding: 16px;
+    font-size: 0.95rem;
   }
 
 
